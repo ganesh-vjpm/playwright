@@ -1,0 +1,13 @@
+2026-06-12 18:33:05.078 [INFO ] Fixture: GlobalSQAPage created
+2026-06-12 18:33:05.268 [INFO ] Navigate → https://www.globalsqa.com/angularJs-protractor/BankingProject/#/login
+2026-06-12 18:33:06.310 [INFO ] GlobalSQA: Navigated to Banking app
+2026-06-12 18:33:06.312 [INFO ] Click: Customer Login
+2026-06-12 18:33:07.219 [INFO ] GlobalSQA: Clicked Customer Login button
+2026-06-12 18:33:07.220 [INFO ] SelectOption: "Hermoine Granger"
+2026-06-12 18:33:08.087 [INFO ] GlobalSQA: Selected customer: Hermoine Granger
+2026-06-12 18:33:08.088 [INFO ] Click: Login
+2026-06-12 18:33:08.170 [INFO ] GlobalSQA: Clicked Login button
+2026-06-12 18:33:08.171 [INFO ] GlobalSQA: Verify welcome message contains "Welcome Hermoine Granger !!"
+2026-06-12 18:33:08.514 [INFO ] GlobalSQA: Welcome message verified ✓
+2026-06-12 18:33:08.517 [INFO ] Click: Logout
+2026-06-12 18:33:08.589 [INFO ] GlobalSQA: Clicked Logout

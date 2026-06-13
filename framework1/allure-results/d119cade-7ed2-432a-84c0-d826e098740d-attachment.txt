@@ -1,0 +1,18 @@
+2026-06-12 18:32:29.789 [INFO ] Fixture: OrangeHRMPage created
+2026-06-12 18:32:29.946 [INFO ] Navigate → https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-06-12 18:32:39.678 [INFO ] OrangeHRM: Navigated to login page
+2026-06-12 18:32:39.680 [INFO ] Fill Username: "invalid_user"
+2026-06-12 18:32:40.632 [INFO ] Fill Password: "invalid_pass"
+2026-06-12 18:32:40.695 [INFO ] Click: Login
+2026-06-12 18:32:42.521 [INFO ] OrangeHRM: Verify invalid credentials alert is Invalid credentials
+2026-06-12 18:32:42.885 [INFO ] OrangeHRM: Invalid credentials alert is visible ✓
+2026-06-12 18:32:42.898 [INFO ] OrangeHRM: IF — Invalid credentials alert is visible
+2026-06-12 18:32:42.899 [INFO ] OrangeHRM: WHILE attempt 1 of 5
+2026-06-12 18:32:42.900 [INFO ] Fill Username: "Admin"
+2026-06-12 18:32:42.941 [INFO ] Fill Password: "admin123"
+2026-06-12 18:32:42.984 [INFO ] Click: Login
+2026-06-12 18:32:44.481 [INFO ] OrangeHRM: Dashboard visible after 1 attempt(s) ✓
+2026-06-12 18:32:44.503 [INFO ] OrangeHRM: Dashboard heading verified ✓
+2026-06-12 18:32:44.505 [INFO ] Click: User Profile Menu
+2026-06-12 18:32:44.643 [INFO ] Click: Logout
+2026-06-12 18:32:46.058 [INFO ] OrangeHRM: Logged out ✓

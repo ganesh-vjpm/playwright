@@ -1,0 +1,62 @@
+2026-06-12 18:32:15.143 [INFO ] Fixture: GlobalSQAPage created
+2026-06-12 18:32:15.277 [INFO ] Navigate → https://www.globalsqa.com/angularJs-protractor/BankingProject/#/login
+2026-06-12 18:32:16.744 [INFO ] GlobalSQA: Navigated to Banking app
+2026-06-12 18:32:16.746 [INFO ] Click: Customer Login
+2026-06-12 18:32:18.698 [INFO ] GlobalSQA: Clicked Customer Login button
+2026-06-12 18:32:18.700 [INFO ] SelectOption: "Hermoine Granger"
+2026-06-12 18:32:19.046 [INFO ] GlobalSQA: Selected customer: Hermoine Granger
+2026-06-12 18:32:19.049 [INFO ] Click: Login
+2026-06-12 18:32:19.127 [INFO ] GlobalSQA: Clicked Login button
+2026-06-12 18:32:19.136 [INFO ] GlobalSQA: Verify welcome message contains "Welcome Hermoine Granger !!"
+2026-06-12 18:32:19.483 [INFO ] GlobalSQA: Welcome message verified ✓
+2026-06-12 18:32:19.485 [INFO ] Click: Logout
+2026-06-12 18:32:19.562 [INFO ] GlobalSQA: Clicked Logout
+2026-06-12 18:32:29.789 [INFO ] Fixture: OrangeHRMPage created
+2026-06-12 18:32:29.946 [INFO ] Navigate → https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-06-12 18:32:39.678 [INFO ] OrangeHRM: Navigated to login page
+2026-06-12 18:32:39.680 [INFO ] Fill Username: "invalid_user"
+2026-06-12 18:32:40.632 [INFO ] Fill Password: "invalid_pass"
+2026-06-12 18:32:40.695 [INFO ] Click: Login
+2026-06-12 18:32:42.521 [INFO ] OrangeHRM: Verify invalid credentials alert is Invalid credentials
+2026-06-12 18:32:42.885 [INFO ] OrangeHRM: Invalid credentials alert is visible ✓
+2026-06-12 18:32:42.898 [INFO ] OrangeHRM: IF — Invalid credentials alert is visible
+2026-06-12 18:32:42.899 [INFO ] OrangeHRM: WHILE attempt 1 of 5
+2026-06-12 18:32:42.900 [INFO ] Fill Username: "Admin"
+2026-06-12 18:32:42.941 [INFO ] Fill Password: "admin123"
+2026-06-12 18:32:42.984 [INFO ] Click: Login
+2026-06-12 18:32:44.481 [INFO ] OrangeHRM: Dashboard visible after 1 attempt(s) ✓
+2026-06-12 18:32:44.503 [INFO ] OrangeHRM: Dashboard heading verified ✓
+2026-06-12 18:32:44.505 [INFO ] Click: User Profile Menu
+2026-06-12 18:32:44.643 [INFO ] Click: Logout
+2026-06-12 18:32:46.058 [INFO ] OrangeHRM: Logged out ✓
+2026-06-12 18:33:05.078 [INFO ] Fixture: GlobalSQAPage created
+2026-06-12 18:33:05.268 [INFO ] Navigate → https://www.globalsqa.com/angularJs-protractor/BankingProject/#/login
+2026-06-12 18:33:06.310 [INFO ] GlobalSQA: Navigated to Banking app
+2026-06-12 18:33:06.312 [INFO ] Click: Customer Login
+2026-06-12 18:33:07.219 [INFO ] GlobalSQA: Clicked Customer Login button
+2026-06-12 18:33:07.220 [INFO ] SelectOption: "Hermoine Granger"
+2026-06-12 18:33:08.087 [INFO ] GlobalSQA: Selected customer: Hermoine Granger
+2026-06-12 18:33:08.088 [INFO ] Click: Login
+2026-06-12 18:33:08.170 [INFO ] GlobalSQA: Clicked Login button
+2026-06-12 18:33:08.171 [INFO ] GlobalSQA: Verify welcome message contains "Welcome Hermoine Granger !!"
+2026-06-12 18:33:08.514 [INFO ] GlobalSQA: Welcome message verified ✓
+2026-06-12 18:33:08.517 [INFO ] Click: Logout
+2026-06-12 18:33:08.589 [INFO ] GlobalSQA: Clicked Logout
+2026-06-12 18:33:08.938 [INFO ] Fixture: OrangeHRMPage created
+2026-06-12 18:33:09.002 [INFO ] Navigate → https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-06-12 18:33:13.519 [INFO ] OrangeHRM: Navigated to login page
+2026-06-12 18:33:13.520 [INFO ] Fill Username: "invalid_user"
+2026-06-12 18:33:14.401 [INFO ] Fill Password: "invalid_pass"
+2026-06-12 18:33:14.439 [INFO ] Click: Login
+2026-06-12 18:33:14.522 [INFO ] OrangeHRM: Verify invalid credentials alert is Invalid credentials
+2026-06-12 18:33:15.718 [INFO ] OrangeHRM: Invalid credentials alert is visible ✓
+2026-06-12 18:33:15.731 [INFO ] OrangeHRM: IF — Invalid credentials alert is visible
+2026-06-12 18:33:15.732 [INFO ] OrangeHRM: WHILE attempt 1 of 5
+2026-06-12 18:33:15.732 [INFO ] Fill Username: "Admin"
+2026-06-12 18:33:15.769 [INFO ] Fill Password: "admin123"
+2026-06-12 18:33:15.807 [INFO ] Click: Login
+2026-06-12 18:33:17.416 [INFO ] OrangeHRM: Dashboard visible after 1 attempt(s) ✓
+2026-06-12 18:33:17.457 [INFO ] OrangeHRM: Dashboard heading verified ✓
+2026-06-12 18:33:17.460 [INFO ] Click: User Profile Menu
+2026-06-12 18:33:17.636 [INFO ] Click: Logout
+2026-06-12 18:33:19.554 [INFO ] OrangeHRM: Logged out ✓

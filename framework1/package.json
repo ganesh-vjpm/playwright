@@ -1,0 +1,34 @@
+{
+  "name": "playwright-pom-framework",
+  "version": "1.0.0",
+  "description": "Enterprise Playwright TypeScript POM Framework with Allure Reports",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:tc065": "npx playwright test tests/TC065_GlobalSQATest.spec.ts",
+    "test:tc066": "npx playwright test tests/TC066_AutomationExerciseTest.spec.ts",
+    "test:tc067": "npx playwright test tests/TC067_DemoQATest.spec.ts",
+    "test:tc068": "npx playwright test tests/TC068_OrangeHRMTest.spec.ts",
+    "test:smoke": "npx playwright test --grep @smoke",
+    "test:regression": "npx playwright test --grep @regression",
+    "test:headed": "npx playwright test --headed",
+    "test:headless": "npx playwright test --headless",
+    "test:chrome": "npx playwright test --project=chromium",
+    "test:firefox": "npx playwright test --project=firefox",
+    "test:parallel": "npx playwright test --workers=4",
+    "report:allure": "allure generate allure-results --clean -o allure-report && allure open allure-report",
+    "report:html": "npx playwright show-report playwright-report",
+    "install:browsers": "npx playwright install",
+    "install:allure": "npm install -g allure-commandline"
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^20.12.12",
+    "typescript": "^5.4.5",
+    "allure-playwright": "^3.0.0-beta.4",
+    "allure-js-commons": "^3.0.0-beta.4"
+  }
+}
